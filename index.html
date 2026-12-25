@@ -1,0 +1,31 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#262421"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Ajedrez"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png"><link rel="manifest" href="manifest.json">
+<title>Ajedrez Amigos</title><link rel="stylesheet" href="style.css"></head><body>
+<section id="home" class="screen">
+  <button id="sound" aria-label="Sonido"></button>
+  <div id="logo"><div class="lg"><img src="pieces/wN.svg" draggable="false" alt=""></div><h1>Ajedrez <b>Amigos</b></h1></div>
+  <label class="name">Tu nombre<input id="name" maxlength="16" placeholder="Jugador" autocomplete="off"></label>
+  <button class="btn" id="resume">Reanudar partida</button>
+  <button class="btn main" id="create"><img src="pieces/wK.svg" alt=""><span>Crear partida<small>Invita a un amigo con un código</small></span></button>
+  <button class="btn main sec" id="join"><img src="pieces/bN.svg" alt=""><span>Unirse con código<small>Entra en la sala de un amigo</small></span></button>
+  <button class="btn main sec" id="cpu"><img src="pieces/wQ.svg" alt=""><span>Contra la máquina<small>8 niveles</small></span></button>
+  <button class="btn main sec" id="local"><img src="pieces/wP.svg" alt=""><span>Dos jugadores<small>En este mismo móvil</small></span></button>
+</section>
+<section id="wait" class="screen">
+  <h2>Comparte este código</h2><div id="code"></div><p id="wnet">Conectando…</p>
+  <div class="spin"></div><p>Esperando a tu amigo</p>
+  <button class="btn" id="share">Compartir</button><button class="btn sec" id="cancel">Cancelar</button>
+</section>
+<section id="game" class="screen">
+  <header><button id="bBack" aria-label="Volver">‹</button><div id="moves"></div></header>
+  <div class="mid">
+  <div id="net"></div>
+  <div class="pl" id="pTop"><div class="av">R<i class="st"></i></div><div class="in"><div class="nm"></div><div class="tk"></div></div><div class="ck"></div></div>
+  <div id="board"></div>
+  <div class="pl" id="pBot"><div class="av">Y<i class="st"></i></div><div class="in"><div class="nm"></div><div class="tk"></div></div><div class="ck"></div></div>
+  </div>
+  <nav><button id="bFlag"><em>⚑</em><span>Rendirse</span></button><button id="bDraw"><em>½</em><span>Tablas</span></button><button id="bUndo"><em>↶</em><span>Deshacer</span></button><button id="bFlip"><em>⇅</em><span>Girar</span></button></nav>
+</section>
+<div id="modal"></div><div id="toast"></div>
+<script>window.addEventListener('error',e=>console.error(e.message))</script><script src="app.js"></script></body></html>
